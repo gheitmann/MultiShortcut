@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="English" characters="255">
+  <Section name="unmapped">
+    <String id="0">Program 2</String>
+    <String id="1">Exefile</String>
+    <String id="2">Arguments</String>
+    <String id="3">Hide MP While Executing</String>
+    <String id="4">Homescreen</String>
+    <String id="5">Picture</String>
+    <String id="6">ButtonImage</String>
+    <String id="7">ButtonImageFocus</String>
+    <String id="8">ButtonCaption</String>
+    <String id="9">General</String>
+    <String id="10">Plugin ID</String>
+    <String id="11">MultiShortcut Configuration</String>
+    <String id="12">Adds button to homepage (dynamic id or static id !)</String>
+    <String id="13">Save</String>
+    <String id="14">Cancel</String>
+    <String id="15">-no name-</String>
+    <String id="16">Picture name must begin with "hover_"</String>
+    <String id="17">PNG File not found : </String>
+    <String id="18">Could not start program !</String>
+    <String id="19">Config Section : </String>
+    <String id="20">Directory</String>
+    <String id="21">Directory doesn't exist : </String>
+    <String id="22">Use Virtual Keyboard</String>
+    <String id="23">Program 1</String>
+    <String id="24">Program 3</String>
+    <String id="25">ExeFile doesn't exist : </String>
+    <String id="26">You have to fill at least one ExeFile !</String>
+    <String id="27">Virtual Keyboard should not be true if no exefile filled !</String>
+    <String id="28">Restart MediaPortal</String>
+    <String id="29">Stop MediaPortal Player</String>
+    <String id="30">Start MediaPortal Player</String>
+    <String id="31">Restart Player is not possible with Restart MP or, without Stop Player</String>
+    <String id="32">Password</String>
+    <String id="33">External call substitute arguments</String>
+    <String id="34">Menu hidden in MP</String>
+    <String id="35">Clear properties after run</String>
+    <String id="36">No program launch defined before !</String>
+    <String id="37">Run after previous launch ended</String>
+  </Section>
+</Language>

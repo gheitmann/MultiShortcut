@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="French" characters="255">
+  <Section name="unmapped">
+    <String id="0">Programme 2</String>
+    <String id="1">Fichier executable</String>
+    <String id="2">Arguments</String>
+    <String id="3">MediaPortal dans la barre de tache</String>
+    <String id="4">Ecran d'accueil</String>
+    <String id="5">Image</String>
+    <String id="6">Bouton de l'image</String>
+    <String id="7">Focus du bouton de l'image</String>
+    <String id="8">Légende du bouton</String>
+    <String id="9">Général</String>
+    <String id="10">Identifiant du plugin</String>
+    <String id="11">Configuration de MultiShortcut</String>
+    <String id="12">Ajoute des boutons sur l'écran d'accueil (id dynamiques ou id statiques !)</String>
+    <String id="13">Sauver</String>
+    <String id="14">Annuler</String>
+    <String id="15">-Sans nom-</String>
+    <String id="16">Le nom de l'image doit commencer par "hover_"</String>
+    <String id="17">Fichier PNG non trouvé : </String>
+    <String id="18">Lancement du programme impossible !</String>
+    <String id="19">Section Config : </String>
+    <String id="20">Répertoire</String>
+    <String id="21">Le répertoire n'existe pas : </String>
+    <String id="22">Utiliser le clavier virtuel</String>
+    <String id="23">Programme 1</String>
+    <String id="24">Programme 3</String>
+    <String id="25">Le Fichier executable n'existe pas : </String>
+    <String id="26">Vous devez renseigner au moins un Fichier executable !</String>
+    <String id="27">Le clavier virtuel ne devrait pas être positionné sans fichier executable renseigné !</String>
+    <String id="28">Redémarrer MediaPortal</String>
+    <String id="29">Arrêter le lecteur de MediaPortal</String>
+    <String id="30">Redémarrer le lecteur de MediaPortal</String>
+    <String id="31">Redémarrer le lecteur n'est pas possible avec Redémarrer MP ou, sans Arrêter le lecteur</String>
+    <String id="32">Mot de passe</String>
+    <String id="33">Appel externe substitue les arguments</String>
+    <String id="34">Menu caché dans MP</String>
+    <String id="35">Supprimer les propriétés du GUI</String>
+    <String id="36">Pas de lancement de programme défini auparavant !</String>
+    <String id="37">Execute après la fin du précédent lancement</String>
+  </Section>
+</Language>

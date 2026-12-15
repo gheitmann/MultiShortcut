@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="German" characters="255">
+  <Section name="unmapped">
+    <String id="0">Anwendung 2</String>
+    <String id="1">Ausführungsdatei</String>
+    <String id="2">Argumente</String>
+    <String id="3">Verstecke MP während der Ausführung</String>
+    <String id="4">Anzeige im Home-Menü</String>
+    <String id="5">Bilddatei für Vorschau</String>
+    <String id="6">ButtonBilddatei</String>
+    <String id="7">ButtonBilddateiFokus</String>
+    <String id="8">ButtonBeschriftung</String>
+    <String id="9">General</String>
+    <String id="10">Plugin ID</String>
+    <String id="11">MultiShortcut Konfiguration</String>
+    <String id="12">Button in Home-Menü einfügen (dynamische oder statische id !)</String>
+    <String id="13">Speichern</String>
+    <String id="14">Abbrechen</String>
+    <String id="15">-kein Name-</String>
+    <String id="16">Bilddatei muss mit "hover_" beginnen</String>
+    <String id="17">PNG-Datei nicht gefunden : </String>
+    <String id="18">Kann Anwendung nicht starten!</String>
+    <String id="19">Konfigurationsbereich : </String>
+    <String id="20">Verzeichnis</String>
+    <String id="21">Verzeichnis existiert nicht : </String>
+    <String id="22">Verwende virtuelles Keyboard</String>
+    <String id="23">Anwendung 1</String>
+    <String id="24">Anwendung 3</String>
+    <String id="25">Ausführungsdatei existiert nicht : </String>
+    <String id="26">Es muss mindestens eine Ausführbare Datei angegeben werden!</String>
+    <String id="27">Die Virtuelle Tastatur sollte nicht aktiviert werden, da keine ausführbare Datei ausgewählt wurde!</String>    
+    <String id="28">MediaPortal neu starten</String>
+    <String id="29">MediaPortal Player stoppen</String>
+    <String id="30">MediaPortal Player starten</String>
+    <String id="31">Neustarten des Players ist nicht möglich ohne MediaPortal neu zu starten oder den Player zu stoppen.</String>
+    <String id="32">Passwort</String>
+    <String id="33">Ersetze außerhalb aufgerufene Argumente</String>    
+    <String id="34">Versteckt in MP</String>
+    <String id="35">Einstellungen nach Programmablauf entfernen.</String>
+    <String id="36">Kein vorheriges Programm definiert!</String>
+    <String id="37">Starten, wenn das vorherige Programm beendet wurde.</String>
+  </Section>
+</Language>
