@@ -44,6 +44,7 @@ Configuration. Each copy gets its own settings section and window ID.
 | Client x64 | `PluginManager: '...\MultiShortcut00.dll' file version: 2.7.0.0`, `MultiShortcut00 MultiShortcut00.dll not found in Mediaportal.xml so adding it now`, End loading, no exception |
 | Client x86 | same, 0 `SKIN: Missing`, no exception |
 | Before the fix (x64) | `Exception while loading GUIWindows instances: MediaPortal.MultiShortcut.MultiShortcut` / `Exception while loading ISetupForm instances: ...` |
+| Functional fixture x64 / x86 | `MultiShortcut.xml` (`MultiShortcut00`, plugin id 26001) starts `cmd.exe /C echo multishortcut-ok>multishortcut_marker.txt` from the client work directory; marker file exists with expected content in both clients |
 
 Origin and licence: see `NOTICE.md`. The plugin is GPL-2.0-or-later (upstream
 header: GNU General Public License version 2).
