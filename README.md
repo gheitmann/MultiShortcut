@@ -52,11 +52,11 @@ header: GNU General Public License version 2).
 <!-- final-verification-screenshots -->
 ## Screenshots
 
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (MultiShortcut, x64, seeded test data):
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (MultiShortcut, x64, 1920x1080, seeded test data):
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Main window | ![MultiShortcut – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![MultiShortcut – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![MultiShortcut – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![MultiShortcut – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Apollo | Interaction state | ![MultiShortcut - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![MultiShortcut - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![MultiShortcut - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![MultiShortcut - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
