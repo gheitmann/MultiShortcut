@@ -1,5 +1,13 @@
 # MultiShortcut for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/
+- Original author(s): kuerb, Framug
+- Licence: GNU General Public License v2.0 (upstream file header).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MultiShortcut adds buttons to the MediaPortal home screen that start external
 programs, batch files or other media. Every copy of the DLL is an independent
 shortcut with its own settings (caption, picture, program, arguments, before/after
